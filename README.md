@@ -25,3 +25,4 @@ A single Bash script for beginners to practise Bash automation: system checks, l
 2. Make executable: `chmod +x shabm.sh`
 3. Run: `sudo ./shabm.sh`  (recommended to get full features)
 
+# shabm-project

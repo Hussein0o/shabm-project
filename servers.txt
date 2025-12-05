@@ -1,0 +1,7 @@
+# servers.txt - one host per line
+# blank lines and lines starting with # are ignored
+8.8.8.8
+1.1.1.1
+localhost
+# STOP   <-- if you include a line with STOP the reader will stop scanning further (demonstrates break)
+
